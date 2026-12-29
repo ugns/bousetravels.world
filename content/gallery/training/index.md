@@ -89,12 +89,17 @@ resources:
       source: Cruise Lines International Association (CLIA)
       caption: State of the Cruise Industry 2025
       date: 2025-08-25
+  - src: StateCruiseIndustry2026.png
+    params:
+      source: Cruise Lines International Association (CLIA)
+      caption: State of the Cruise Industry 2026
+      date: 2026-09-24
   - src: CLIA-CCC.jpg
     params:
       source: Cruise Lines International Association (CLIA)
       caption: Certified Cruise Counsellor (CCC)
       date: 2025-11-14
-  - src: AccessibleCruiseTravel.png
+  - src: AccessibleTravelCertificate.png
     params:
       source: Cruise Lines International Association (CLIA)
       caption: Accessible Travel Certificate Program
@@ -105,4 +110,9 @@ resources:
       source: InteleTravel
       caption: InteleTravel Dream Maker
       date: 2026-01-17
+  - src: Exploration_Expedition_Travel.png
+    params:
+      source: InteleTravel
+      caption: InteleTravel Exploration & Expedition Travel Specialist
+      date: 2026-11-21
 ---
