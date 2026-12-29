@@ -89,7 +89,7 @@ resources:
       source: Cruise Lines International Association (CLIA)
       caption: State of the Cruise Industry 2025
       date: 2025-08-25
-  - src: StateCruiseIndustry2026.jpg
+  - src: StateCruiseIndustry2026.png
     params:
       source: Cruise Lines International Association (CLIA)
       caption: State of the Cruise Industry 2026
